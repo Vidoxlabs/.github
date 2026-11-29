@@ -125,16 +125,16 @@ The catalog below is refreshed automatically. The banners and short descriptions
 <!-- BEGIN REPO TABLE -->
 | Repository | Description | Language | Stars |
 |---|---|---|---|
-| [.github](https://github.com/Vidoxlabs/.github) | Vidoxlabs org profile: the agentic frameworks family, its shared engineering law, and org-wide contributor, security, and issue tooling. | - | 0 |
+| [.github](https://github.com/Vidoxlabs/.github) | Vidoxlabs org profile: the agent systems, their shared engineering law, and org-wide contributor, security, and issue tooling. | - | 0 |
 | [aestivation](https://github.com/Vidoxlabs/aestivation) | Admission and review for agent work: plan validation, verdicts, the assembly gate. | JavaScript | 0 |
 | [bloom](https://github.com/Vidoxlabs/bloom) | The agent workspace: create a head agent, share a desktop, follow the work from brief to artifact. | JavaScript | 0 |
 | [capillary](https://github.com/Vidoxlabs/capillary) | Context retrieval and relations for agent workspaces: provenance-honest sources, bounded packets. | JavaScript | 0 |
-| [docs](https://github.com/Vidoxlabs/docs) | Documentation for the Vidoxlabs agent family: written here, synced from every public repository. | JavaScript | 0 |
+| [docs](https://github.com/Vidoxlabs/docs) | Documentation for the Vidoxlabs agent systems: written here, synced from every public repository. | JavaScript | 0 |
 | [drosera](https://github.com/Vidoxlabs/drosera) | Tooling for agents: tool faces, skills, hooks, cookbooks. | JavaScript | 0 |
 | [lattice](https://github.com/Vidoxlabs/lattice) | The Vidoxlabs website: Vivarium, its systems, live status and docs. | JavaScript | 0 |
 | [myosotis](https://github.com/Vidoxlabs/myosotis) | Governed memory for agents: consent to keep, structural forget. | JavaScript | 0 |
 | [seed](https://github.com/Vidoxlabs/seed) | Harness foundation for agent workspaces: run contracts, tool identity, provider adapters. | JavaScript | 0 |
-| [trellis](https://github.com/Vidoxlabs/trellis) | Multi-point testing for the agent family: shape, behavior, consistency, operational. | JavaScript | 0 |
+| [trellis](https://github.com/Vidoxlabs/trellis) | Multi-point testing for the agent systems: shape, behavior, consistency, operational. | JavaScript | 0 |
 | [videsign](https://github.com/Vidoxlabs/videsign) | Component library for stylistic consistency and modular placement across developments. | JavaScript | 0 |
 | [vivarium](https://github.com/Vidoxlabs/vivarium) | Vivarium: the personal agent platform. Seven systems, one pinned tree. | JavaScript | 0 |
 <!-- END REPO TABLE -->
