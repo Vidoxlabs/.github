@@ -1,7 +1,7 @@
 # Vidoxlabs CI — reusable workflow template
 #
-# The public agent-family discipline, as a starting point:
-#   - Node >= 22.13 (engines floor the family repos pin)
+# The public agent-systems discipline, as a starting point:
+#   - Node >= 22.13 (engines floor the system repos pin)
 #   - `npm test` is a hard gate — never continue-on-error
 #   - zero runtime dependencies, so install only when lockfiles exist
 # Edit for the needs of the repo you copy this into.
