@@ -1,6 +1,6 @@
 # Contributing to Vidoxlabs
 
-Thank you for your interest in contributing. The public repositories, the agent family and the design system, share one engineering law, and contributions are held to it.
+Thank you for your interest in contributing. The public repositories, the agent systems and the design system, share one engineering law, and contributions are held to it.
 
 ## Public repositories
 
@@ -11,7 +11,7 @@ Thank you for your interest in contributing. The public repositories, the agent 
 | [`myosotis`](https://github.com/Vidoxlabs/myosotis) | Governed memory: consent, keep, structural forget |
 | [`aestivation`](https://github.com/Vidoxlabs/aestivation) | Plans, deterministic validation, verdicts, the assembly gate |
 | [`drosera`](https://github.com/Vidoxlabs/drosera) | Tool faces, skills, hooks, cookbooks |
-| [`trellis`](https://github.com/Vidoxlabs/trellis) | Multi-point testing over the family |
+| [`trellis`](https://github.com/Vidoxlabs/trellis) | Multi-point testing over the systems |
 | [`bloom`](https://github.com/Vidoxlabs/bloom) | The team workspace harness |
 | [`videsign`](https://github.com/Vidoxlabs/videsign) | Design system, semantic tokens, MCP server |
 
@@ -25,13 +25,13 @@ Thank you for your interest in contributing. The public repositories, the agent 
 
 1. Branch from `main`.
 2. Make your changes; keep PRs focused: one logical change per PR.
-3. `npm test` must pass locally (Node >= 22.13; family repos use the built-in `node --test` runner and have zero runtime dependencies).
+3. `npm test` must pass locally (Node >= 22.13; system repos use the built-in `node --test` runner and have zero runtime dependencies).
 4. Docs change with code in the same PR. There is no "docs later."
 5. Use the PR template when submitting.
 
 ## Claim discipline
 
-Every capability in a family repository carries a label, and it must be true on its face:
+Every capability in a system repository carries a label, and it must be true on its face:
 
 - `implemented`: tested code exists, and a test is named for it.
 - `specified`: a contract defines it; no shipped code does it yet.
@@ -42,7 +42,7 @@ If your PR adds or touches a claim, its label must match the evidence in the PR.
 
 ## Code standards
 
-- **Family repositories:** ESM, zero runtime dependencies, frozen records, deterministic validation over data, and every behavioral rule visible as a test.
+- **System repositories:** ESM, zero runtime dependencies, frozen records, deterministic validation over data, and every behavioral rule visible as a test.
 - **videsign:** all design tokens must follow the `category-role-variant-state` matrix defined in `DESIGN.md`. No arbitrary values consumer-side. Run `npm run lint` and `npm run tokens` before submitting.
 
 ## Public safety
@@ -61,4 +61,4 @@ The subject states what changed; the body explains why, and the footer carries c
 
 ## License
 
-Each repository states its license. The agent family is MIT.
+Each repository states its license. The agent systems are MIT.

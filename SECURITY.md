@@ -22,7 +22,7 @@ This policy applies to all public Vidoxlabs repositories:
 | [`myosotis`](https://github.com/Vidoxlabs/myosotis) | Consent records, structural forget, epoch-stamped projections |
 | [`aestivation`](https://github.com/Vidoxlabs/aestivation) | Plan validation, verdict ledger, assembly gate |
 | [`drosera`](https://github.com/Vidoxlabs/drosera) | Tool faces, skills, hooks, cookbook reference resolution |
-| [`trellis`](https://github.com/Vidoxlabs/trellis) | Probe execution, verdict aggregation, family grid runner |
+| [`trellis`](https://github.com/Vidoxlabs/trellis) | Probe execution, verdict aggregation, cross-system grid runner |
 | [`bloom`](https://github.com/Vidoxlabs/bloom) | The team workspace harness |
 | [`videsign`](https://github.com/Vidoxlabs/videsign) | MCP server, design tokens, CI pipeline |
 | [`.github`](https://github.com/Vidoxlabs/.github) | Issue templates, org profile, org workflows |
